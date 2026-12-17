@@ -1,4 +1,3 @@
-## Dictionary Operations in Python: Merging Two Dictionaries
 
 ## 🎯 Aim
 To write a Python program that merges **two dictionaries** and combines their key-value pairs.
@@ -10,12 +9,17 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
+```python
 a=eval(input())
 b=eval(input())
-print({**b,**a})
+c=a.copy()
+c.update(b)
+print(c)
+```
 
 ## Output
-![image](https://github.com/user-attachments/assets/5a004e3f-fbe6-4084-bea6-3524a9a0f464)
+<img width="966" height="290" alt="image" src="https://github.com/user-attachments/assets/fcfb004a-98d5-4eb5-b339-eb4ad0690fbf" />
 
 ## Result
-This program that merges **two dictionaries** and combines their key-value pairs is successfully executed.
+Thus the program executed successfully.
+
