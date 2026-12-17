@@ -30,17 +30,17 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-d=eval(input())
+```python
+data=eval(input())
+sort=dict(sorted(data.items()))
 print("Keys and Values sorted in alphabetical order by the key")
-for key in sorted(d):
-    print((key,d[key]),end=' ')
+for key, value in sort.items():
+    print(f"({key}, {value}) ",end="")
+```
 
 ## Sample Output
-![image](https://github.com/user-attachments/assets/d12a6133-d25e-4d7a-987d-bffde4111975)
-
+<img width="1190" height="110" alt="image" src="https://github.com/user-attachments/assets/83f80e53-1b80-4d55-8a2d-7c7912d3534a" />
 
 ## Result
-This program that sorts a dictionary's:
-- Keys in alphabetical order
-- Values in alphabetical order
-is successfully executed.
+Thus, the program has been successfully executed.
+
